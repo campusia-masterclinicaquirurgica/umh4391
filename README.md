@@ -42,8 +42,18 @@ App de aprendizaje para la asignatura 4391 (Aplicación de la evidencia científ
 - Josefa Marcos Sanmartín · Universidad Miguel Hernández de Elche · ORCID [0000-0001-5907-8142](https://orcid.org/0000-0001-5907-8142)
 - María Isabel Acién Sánchez · Universidad Miguel Hernández de Elche · ORCID pendiente
 - Luis Gómez Pérez · Universidad Miguel Hernández de Elche · ORCID pendiente
+- Elena Asensio Martínez · Profesorado externo de la asignatura (UMH 4391) · ORCID [0000-0001-8571-961X](https://orcid.org/0000-0001-8571-961X)
+- Ana María Pérez Carbonell · Profesorado externo de la asignatura (UMH 4391) · ORCID pendiente
+- Ana Beatriz Sánchez Heras · Profesorado externo de la asignatura (UMH 4391) · ORCID pendiente
+- María Morante Hernández · Profesorado externo de la asignatura (UMH 4391) · ORCID pendiente
+- Pedro Antonio Cascales Campos · Universidad de Murcia · ORCID [0000-0001-6703-6372](https://orcid.org/0000-0001-6703-6372)
+- Antonio Piñero Madrona · Hospital Universitario Virgen de la Arrixaca · ORCID [0000-0002-7718-8318](https://orcid.org/0000-0002-7718-8318)
+- Álvaro Arjona Sánchez · Profesorado externo de la asignatura (UMH 4391) · ORCID pendiente
+- Beatriz Febrero Sánchez · Profesorado externo de la asignatura (UMH 4391) · ORCID [0000-0002-8806-2147](https://orcid.org/0000-0002-8806-2147)
+- Víctor López López · Profesorado externo de la asignatura (UMH 4391) · ORCID pendiente
+- María Luisa Sánchez Ferrer · Profesorado externo de la asignatura (UMH 4391) · ORCID pendiente
 
-Fernando Borrás Rocher desarrolla la app; el profesorado de la asignatura figura como coautor. Antes de publicar hace falta la conformidad de cada coautor con la licencia MIT. Los ORCID pendientes se añadirán en una versión nueva.
+Fernando Borrás Rocher desarrolla la app; el profesorado de la asignatura (interno y externo, según la guía) figura como coautor. Antes de publicar hace falta la conformidad de cada coautor con la licencia MIT. Los ORCID pendientes se añadirán en una versión nueva.
 
 ## Límites
 - Los objetivos son literales de la guía (los dos repetidos se cuentan una vez); el resto de textos docentes está pendiente de revisión por el profesorado.

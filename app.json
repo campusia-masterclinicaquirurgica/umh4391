@@ -182,6 +182,51 @@
     {
       "name": "Luis Gómez Pérez",
       "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Elena Asensio Martínez",
+      "affiliation": "Profesorado externo de la asignatura (UMH 4391)",
+      "orcid": "0000-0001-8571-961X"
+    },
+    {
+      "name": "Ana María Pérez Carbonell",
+      "affiliation": "Profesorado externo de la asignatura (UMH 4391)"
+    },
+    {
+      "name": "Ana Beatriz Sánchez Heras",
+      "affiliation": "Profesorado externo de la asignatura (UMH 4391)"
+    },
+    {
+      "name": "María Morante Hernández",
+      "affiliation": "Profesorado externo de la asignatura (UMH 4391)"
+    },
+    {
+      "name": "Pedro Antonio Cascales Campos",
+      "affiliation": "Universidad de Murcia",
+      "orcid": "0000-0001-6703-6372"
+    },
+    {
+      "name": "Antonio Piñero Madrona",
+      "affiliation": "Hospital Universitario Virgen de la Arrixaca",
+      "orcid": "0000-0002-7718-8318"
+    },
+    {
+      "name": "Álvaro Arjona Sánchez",
+      "affiliation": "Profesorado externo de la asignatura (UMH 4391)"
+    },
+    {
+      "name": "Beatriz Febrero Sánchez",
+      "affiliation": "Profesorado externo de la asignatura (UMH 4391)",
+      "orcid": "0000-0002-8806-2147"
+    },
+    {
+      "name": "Víctor López López",
+      "affiliation": "Profesorado externo de la asignatura (UMH 4391)"
+    },
+    {
+      "name": "María Luisa Sánchez Ferrer",
+      "affiliation": "Profesorado externo de la asignatura (UMH 4391)"
     }
-  ]
+  ],
+  "version": "0.9.1"
 }

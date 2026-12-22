@@ -48,7 +48,7 @@ async def main():
         if CAP: CAP.mkdir(parents=True, exist_ok=True)
         check('CSP bloquea otros orígenes', await h.csp_bloquea()); check('CSP sin bases externas', 'eutils' not in await p.evaluate("document.querySelector('meta[http-equiv=Content-Security-Policy]').content"))
         check('español por defecto', await p.evaluate('LANG') == 'es'); f = await h.faltan_traducciones(); check('no faltan traducciones', f == [], str(f))
-        check('figuran los 31 autores, 17 con ORCID', await p.locator('.fa-autor').count() == 31 and await p.locator('.fa-autor a.fa-orcid').count() == 17 and await p.locator('.fa-orcid-pend').count() == 14); await cap('inicio'); await axe(p, 'inicio')
+        check('figuran los 41 autores, 21 con ORCID', await p.locator('.fa-autor').count() == 41 and await p.locator('.fa-autor a.fa-orcid').count() == 21 and await p.locator('.fa-orcid-pend').count() == 20); await cap('inicio'); await axe(p, 'inicio')
         await h.ctx.set_offline(True)                                   # toda la app funciona sin red
         for i, l in enumerate(LABS):
             await p.evaluate(f"go(hubDe('{l}'))"); check(f'{l}: simulador bloqueado hasta predecir', await p.locator(f'#sim-{l} .fa-velo').count() == 1)
