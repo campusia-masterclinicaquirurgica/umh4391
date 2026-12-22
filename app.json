@@ -1,0 +1,187 @@
+{
+  "slug": "umh4391",
+  "name": "umh4391",
+  "tagline": "Aplicación de la evidencia científica a la medicina (UMH 4391)",
+  "description": "Ocho laboratorios para leer críticamente un ensayo clínico y aplicar sus resultados a un paciente (preguntas clínicas, pirámide 6S, validez, resultados, aplicabilidad, GRADE, IA diagnóstica y referencias), con un espacio para la lectura crítica que pide la guía (escenario, dos preguntas, lectura en 11 pasos y CONSORT 2025) y otro para comprobar la lista de referencias exportada del gestor bibliográfico. Asignatura Aplicación de la evidencia científica a la medicina, del Máster Universitario en Investigación Clínica y Quirúrgica de la UMH.",
+  "eyebrow": "UMH 4391 · Máster Universitario en Investigación Clínica y Quirúrgica",
+  "h1": "Del ensayo *a la decisión con tu paciente*",
+  "lede": "Ocho laboratorios, tu lectura crítica y tus referencias, en el formato de la guía.",
+  "logo_icon": "scale",
+  "ia": true,
+  "lang": "es",
+  "langs": [
+    "es",
+    "en",
+    "pt"
+  ],
+  "modules": [
+    "00-utils",
+    "10-persist",
+    "20-providers",
+    "30-verify",
+    "60-nav",
+    "65-i18n",
+    "70-report"
+  ],
+  "app_js": [
+    "curriculum.js",
+    "labs.js",
+    "nucleo.js",
+    "retos.js",
+    "app.js",
+    "sims.js",
+    "lectura.js",
+    "inicio.js"
+  ],
+  "i18n": {
+    "en": {
+      "title": "umh4391 · Applying scientific evidence to medicine"
+    },
+    "pt": {
+      "title": "umh4391 · Aplicação da evidência científica à medicina"
+    }
+  },
+  "authors": [
+    {
+      "name": "Fernando Borrás Rocher",
+      "affiliation": "Universidad Miguel Hernández de Elche",
+      "orcid": "0000-0002-5519-4573"
+    },
+    {
+      "name": "Eva María de Miguel Balsa",
+      "affiliation": "Universidad Miguel Hernández de Elche",
+      "orcid": "0000-0002-2117-7257"
+    },
+    {
+      "name": "Celia Villodre Tudela",
+      "affiliation": "Universidad Miguel Hernández de Elche",
+      "orcid": "0000-0002-3532-932X"
+    },
+    {
+      "name": "Silvia Carbonell Morote",
+      "affiliation": "Universidad Miguel Hernández de Elche",
+      "orcid": "0000-0002-5013-3923"
+    },
+    {
+      "name": "María Carmen Zaragoza Zaragoza",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Asunción Candela Gomis",
+      "affiliation": "Universidad Miguel Hernández de Elche",
+      "orcid": "0000-0002-7493-5218"
+    },
+    {
+      "name": "Cristina Alenda González",
+      "affiliation": "Universidad Miguel Hernández de Elche",
+      "orcid": "0000-0002-0560-1759"
+    },
+    {
+      "name": "Andrés Navarro Ruiz",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Cristian Fernández Martínez",
+      "affiliation": "Universidad Miguel Hernández de Elche",
+      "orcid": "0000-0003-0333-4690"
+    },
+    {
+      "name": "José María Rodríguez Ingelmo",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Cándido Fernando Alcázar López",
+      "affiliation": "Universidad Miguel Hernández de Elche",
+      "orcid": "0000-0001-9726-9310"
+    },
+    {
+      "name": "Antonio Arroyo Sebastián",
+      "affiliation": "Universidad Miguel Hernández de Elche",
+      "orcid": "0000-0003-0157-5175"
+    },
+    {
+      "name": "Rosa María Bermejo de las Heras",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Ana María Palacios Marqués",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Isabel Belinchón Romero",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "José Manuel Ramos Rincón",
+      "affiliation": "Universidad Miguel Hernández de Elche",
+      "orcid": "0000-0002-6501-9867"
+    },
+    {
+      "name": "Antonio García López",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "María Carmen Matoses Chirivella",
+      "affiliation": "Universidad Miguel Hernández de Elche",
+      "orcid": "0000-0001-5338-4368"
+    },
+    {
+      "name": "Leticia Soriano Irigaray",
+      "affiliation": "Universidad Miguel Hernández de Elche",
+      "orcid": "0000-0002-1469-1178"
+    },
+    {
+      "name": "Francisco López Rodríguez-Arias",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Luis Jorge Cerezal Garrido",
+      "affiliation": "Universidad Miguel Hernández de Elche",
+      "orcid": "0000-0002-4934-0255"
+    },
+    {
+      "name": "María Josefa García Teruel",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Jorge Luis Alió del Barrio",
+      "affiliation": "Universidad Miguel Hernández de Elche",
+      "orcid": "0000-0002-8082-1751"
+    },
+    {
+      "name": "Luis Sánchez Guillén",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Manuel Díez Miralles",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Francisco José Quereda Seguí",
+      "affiliation": "Universidad Miguel Hernández de Elche",
+      "orcid": "0000-0003-4521-9033"
+    },
+    {
+      "name": "Francisco Javier Lacueva Gómez",
+      "affiliation": "Universidad Miguel Hernández de Elche",
+      "orcid": "0000-0002-0688-9168"
+    },
+    {
+      "name": "José Juan Talavera Gosálbez",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Josefa Marcos Sanmartín",
+      "affiliation": "Universidad Miguel Hernández de Elche",
+      "orcid": "0000-0001-5907-8142"
+    },
+    {
+      "name": "María Isabel Acién Sánchez",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Luis Gómez Pérez",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    }
+  ]
+}
